@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use or build on this reference architecture, please cite it as below."
+title: "Open Analytics (OA): A Vendor-Neutral Reference Architecture for Modern Analytics and ML"
+abstract: >-
+  Open Analytics (OA) is an open, vendor-neutral reference architecture for a
+  modern analytics and machine-learning platform. It synthesizes publicly
+  documented, industry-standard patterns — lakehouse, data mesh, MLOps, and
+  zero-trust — into a coherent, composable design across nine decoupled
+  components, with MLOps as a first-class citizen of the data platform.
+type: dataset
+authors:
+  - family-names: Agaev
+    given-names: Roman
+    orcid: ""
+version: "1.0.0"
+date-released: "2026-07-16"
+license: CC-BY-4.0
+keywords:
+  - data architecture
+  - lakehouse
+  - data mesh
+  - MLOps
+  - data engineering
+  - reference architecture
+  - zero trust
+  - platform engineering
+repository-code: "https://github.com/<your-handle>/open-analytics"
